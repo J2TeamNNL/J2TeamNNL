@@ -8,8 +8,8 @@ Senior Software Engineer working on production systems, AI integration, and engi
 
 <!-- NOW_PLAYING:START -->
 <p>
-  <a href="https://open.spotify.com/track/4jNwGPsmAT5BIaAtHSvaR1"><img src="https://raw.githubusercontent.com/J2TeamNNL/J2TeamNNL/master/assets/now-playing-spotify.svg?t=47463335382" alt="一起走過的日子 - 電影《至尊無上II之永霸天下》歌曲 — Andy Lau" width="350" /></a>
-  <a href="https://music.youtube.com"><img src="https://raw.githubusercontent.com/J2TeamNNL/J2TeamNNL/master/assets/now-playing-youtube.svg?t=47463335382" alt="YouTube Music" width="350" /></a>
+  <a href="https://open.spotify.com/track/4jNwGPsmAT5BIaAtHSvaR1"><img src="https://raw.githubusercontent.com/J2TeamNNL/J2TeamNNL/master/assets/now-playing-spotify.svg?t=47506353816" alt="一起走過的日子 - 電影《至尊無上II之永霸天下》歌曲 — Andy Lau" width="350" /></a>
+  <a href="https://music.youtube.com"><img src="https://raw.githubusercontent.com/J2TeamNNL/J2TeamNNL/master/assets/now-playing-youtube.svg?t=47506353816" alt="YouTube Music" width="350" /></a>
 </p>
 <!-- NOW_PLAYING:END -->
 
